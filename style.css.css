@@ -1,0 +1,128 @@
+body{
+    background: #5e8bb9;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+   .topo{
+    background: #d32f2f;
+    color: white;
+    padding: 18px;
+    font-weight: bold;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+   }
+
+   /* Botao hamburger*/
+   .menu-hamburger {
+    font-size: 24px;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+/* Menu Lateral */
+.munu-lateral{
+    position: fixed;
+    top: 0;
+    left: 250px; /* escondido inicialmente */
+     width: 250px;
+    height: 100%;
+    background: #fff;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+    padding-top: 60px;
+    transition: left 0.3s;
+    z-index: 1000;
+}
+.menu-lateral a {
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    color: #d32f2f;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    border-bottom: 1px solid #eee;
+}
+
+.menu-lateral a i {
+    margin-right: 10px;
+}
+
+.menu-lateral.show {
+    left: 0;
+}
+
+   .boas-vindas{
+    text-align: center;
+    color: #333;
+    font-size: 16px;
+    margin: 20px;
+}
+.grid-emergencias{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 0 15px;
+    text-align: center;
+    text-decoration: none;
+    color: #333;
+    font-size: 11px;
+    font-weight: bold;
+    box-shadow: 0 2px 5px red;
+}
+
+.card img{
+    width: 130px;
+    height: 100px;
+    margin-bottom: 8px;
+}
+
+/* INCLUIR AQUI: estilos para deixar os cards bonitos */
+.card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.lista-menu{
+    margin-top: 25px;
+    border-top: 1px solid #eee;
+
+}
+
+.item-menu{
+    display: block;
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    text-decoration: none;
+    color: #d32f2f;
+    font-weight: 500;
+    font-size: 14px;
+}
+ .btn{
+    display: inline-block;
+    background: #d32f2f;
+    box-shadow: 2px 2px black;
+    color: white;
+    padding: 15px 40px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: 0.3s;
+ }
+
+ .btn:hover {
+    background: #b71c1c;
+ }

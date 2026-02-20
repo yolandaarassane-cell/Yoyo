@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vida Alerta</title>
+    <link rel="stylesheet" href="My app.css">
+</head>
+<body>
+    <div class="dispositivo">
+    <header class="topo">
+       
+        <div class="menu-hamburger" onclick="toggleMenu()">
+            <i class="fas fa-bars"></i>
+        </div>
+        <h1>Vida Alerta</h1>
+    </header>
+
+    
+    <nav id="menuLateral" class="menu-lateral">
+        <a href="Definicoes.html" class="item-menu"><i class="fas fa-cog"></i>Definicoes</a>
+        <a href="Sobre.html" class="item-menu"><i class="fas fa-info-circle"></i>Sobre</a>
+        <a href="Avaliar.html" class="item-menu"><i class="fas fa-star"></i>Avaliar</a>
+    </nav>
+
+    <main class="conteudo">
+        <h2 class="boas-vindas">Ola! Como podemos ajudar?</h2>
+
+        <div class="grid-emergencias">
+            <a href="javascript:void(0)" onclick="mostrarEmergencia('paragem')" class="card">
+                <img src="c:\Users\ajrad\Desktop\Coracao.jpg" width="130" height="100" alt="Coracao">
+                <p>Paragem Cardiaca</p>
+            </a>
+
+            <a href="javascript:void(0)" onclick="mostrarEmergencia('transito')" class="card">
+                <img src="c:\Users\ajrad\Desktop\images (1).jpg"  width="130" height="100" alt="Carro">
+
+                   <p>Acidente de Transito</p>
+                
+            </a>
+
+            <a href="javascript:void(0)" onclick="mostrarEmergencia('afogamento')" class="card">
+                <img src="c:\Users\ajrad\Desktop\images (2).jpg"  width="130" height="100" alt="Agua">
+
+                <p>Afogamento</p>
+            </a>
+
+            <a href="javascript:void(0)" onclick="mostrarEmergencia('queimaduras')" class="card">
+                <img src="c:\Users\ajrad\Desktop\download (1).jpg"  width="130" height="100" alt="Fogo">
+                <p>Queimaduras</p>
+            </a>
+        </div>
+
+        <nav class="lista-menu">
+            <a href="Guia de seguranca.html">📖 Guia de Primeiros Socorros</a><br>
+            <a href="Video.html" >🎥 Videos demonstrativos</a><br>
+            <a href="Mapa.html">📍Localizar Hospitais</a>
+            
+        </nav><br>
+
+        <a href="my app2.html" class="btn">Proximo</a>
+    </main><br><br>
+
+    <script>
+        function mostrarEmergencia(tipo){
+            const mensagem = {
+                paragem: "PARAGEM CARDIACA:\nVerifique se a vitima esta respondendo;\nligue 112;\nInicie as compressoes toracicas rapidas e fortes.",
+                transito: "ACIDENTE DE TRÂNSITO:\nGaranta a sua segurança;\nSinalize o local;\nNão mova os feridos.",
+
+        afogamento: "AFOGAMENTO:\nRetire a vítima da água sem se colocar em risco;\nVerifique a respiração;\nInicie manobras de reanimação se necessário.",
+
+        queimaduras: "QUEIMADURAS:\nArrefeça com água corrente fria;\nNão remova roupas coladas;\nCubra com gaze limpa."
+            };
+            alert(mensagem[tipo]);
+
+            {
+                
+                function toggleMenu(){
+                    const menu = document.getElementById("menuLaterar");
+                    menu.classList.toggle("show");
+                }
+            }
+        }
+    </script>
+
+        <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</div>
+</body>
+</html>
